@@ -1,0 +1,281 @@
+/* UrbanPulse - Professional dark dashboard */
+
+/* 1. Design variables */
+
+:root {
+    --background: #0B1120;
+    --sidebar: #111827;
+    --surface: #1E293B;
+    --surface-hover: #263449;
+    --primary: #2DD4BF;
+    --primary-dark: #14B8A6;
+    --text-primary: #F1F5F9;
+    --text-secondary: #A8B6CA;
+    --border: #334155;
+}
+
+
+/* 2. Main application */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text-primary);
+}
+
+[data-testid="stHeader"] {
+    background-color: var(--background);
+}
+
+[data-testid="stMainBlockContainer"],
+.main .block-container {
+    width: 100%;
+    max-width: none;
+    padding: 4rem clamp(1rem, 2.4vw, 2.5rem) 2rem;
+}
+
+
+/* 3. Typography */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--text-primary) !important;
+    font-weight: 650;
+    letter-spacing: -0.025em;
+}
+
+[data-testid="stMainBlockContainer"] h1 {
+    font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+    line-height: 1.25;
+}
+
+[data-testid="stMainBlockContainer"] h2 {
+    font-size: 1.5rem;
+}
+
+[data-testid="stMainBlockContainer"] h3 {
+    font-size: 1.2rem;
+}
+
+hr {
+    border-color: var(--border) !important;
+    margin-top: 0.75rem !important;
+    margin-bottom: 0.75rem !important;
+}
+
+
+/* 4. Sidebar navigation */
+
+[data-testid="stSidebar"] {
+    background-color: var(--sidebar) !important;
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label {
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    width: 100%;
+    padding: 10px 12px;
+    min-height: 40px;
+    border-radius: 8px;
+    transition: background-color 0.15s ease;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+    background-color: var(--surface-hover);
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) {
+    background-color: rgba(45, 212, 191, 0.12);
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) p {
+    color: var(--primary) !important;
+    font-weight: 600;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label:focus-within {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+
+/* 5. KPI metric cards */
+
+[data-testid="stMetric"] {
+    background-color: var(--surface) !important;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    min-height: 112px;
+}
+
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p {
+    color: var(--text-secondary) !important;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text-primary) !important;
+    font-size: clamp(1.3rem, 1.8vw, 1.9rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* 6. Chart containers */
+
+[data-testid="stPlotlyChart"] {
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+/* 7. Data tables */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+
+/* 8. Buttons */
+
+.stButton>button,
+.stDownloadButton>button {
+    background-color: var(--surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-weight: 500;
+    min-height: 38px;
+    transition: background-color 0.15s ease,
+        border-color 0.15s ease;
+}
+
+.stButton>button:hover,
+.stDownloadButton>button:hover {
+    background-color: var(--surface-hover);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.stButton>button[kind="primary"],
+.stDownloadButton>button[kind="primary"] {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--background);
+    font-weight: 600;
+}
+
+.stButton>button[kind="primary"]:hover,
+.stDownloadButton>button[kind="primary"]:hover {
+    background-color: #5EEAD4;
+    color: var(--background);
+}
+
+.stButton>button:focus-visible,
+.stDownloadButton>button:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+
+/* 9. Filter labels */
+
+[data-testid="stWidgetLabel"] p {
+    color: var(--text-primary) !important;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+
+/* 10. Captions and supporting information */
+
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p,
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    color: var(--text-secondary) !important;
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+
+/* 11. Analytical tabs */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.stTabs [data-baseweb="tab"] {
+    padding: 10px 16px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--primary) !important;
+}
+
+
+/* 12. Expandable sections */
+
+[data-testid="stExpander"] {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+
+/* 13. Smaller screen adjustments */
+
+@media (max-width: 768px) {
+
+    [data-testid="stMainBlockContainer"],
+    .main .block-container {
+        padding: 4rem 1rem 1.5rem;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 12px;
+        min-height: 90px;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.4rem;
+    }
+
+    [data-testid="stPlotlyChart"] {
+        padding: 5px;
+    }
+
+    .stTabs [data-baseweb="tab"] {
+        padding: 8px 12px;
+    }
+}
+
+
+/* 14. Reduced-motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .stButton>button,
+    .stDownloadButton>button,
+    [data-testid="stSidebar"] [data-testid="stRadio"] label {
+        transition: none;
+    }
+}

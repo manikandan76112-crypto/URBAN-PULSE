@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # URBAN-PULSE
 =======
 # UrbanPulse
@@ -531,4 +530,3 @@ Dataset provided by NYC Open Data and NYC 311.
 
 The project follows the UrbanPulse project reference
 and analytical requirements provided by the GUVI mentor.
->>>>>>> 25554e3 (project file)

@@ -1,6 +1,4 @@
 # URBAN-PULSE
-=======
-# UrbanPulse
 
 ## NYC 311 Citizen Complaint Intelligence & Resolution Analytics
 
